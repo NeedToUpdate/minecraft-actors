@@ -32,8 +32,11 @@ export function collectForRoutine(game: GameData): ActorRoutine<{ item: string; 
       let barren = 0;
       let why = '';
       const evidence = () => ({ delivered, target: p.count, carried: held(backend, [p.item]), ...(raw ? { [`${raw}_carried`]: held(backend, [raw]) } : {}) });
+      const handsOff = (ms: number) => ctx.env.state.set('hands_off_store_until', ms ? ctx.env.clock.now() + ms : 0);
+      try {
       while (delivered < p.count) {
         throwIfAborted(ctx.signal);
+        handsOff(20 * MINUTE);
         const want = Math.min(p.count - delivered, LOAD);
         const before = held(backend, [p.item]) + (raw ? held(backend, [raw]) : 0);
         if (held(backend, [p.item]) < want) {
@@ -69,6 +72,7 @@ export function collectForRoutine(game: GameData): ActorRoutine<{ item: string; 
         if (barren >= 3) return blocked(`${delivered} of ${p.count} ${p.item} put in; the last tries brought nothing: ${why}`, 'Done again later it carries on from what is already in the chest.', evidence());
       }
       return completed(`all ${p.count} ${p.item} are in the chest`, evidence());
+      } finally { handsOff(0); }
     },
   };
 }

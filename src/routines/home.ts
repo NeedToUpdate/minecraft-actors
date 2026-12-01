@@ -175,6 +175,7 @@ const LOOK_AGAIN_MS = 5 * MINUTE;
 export async function takeFromTownChest(ctx: Ctx, wanted: (name: string) => boolean, count: number): Promise<number> {
   const { backend, state, clock } = ctx.env;
   if (count <= 0) return 0;
+  if (clock.now() < state.get<number>('hands_off_store_until', 0)) return 0; // collecting for a chest: see collect_for
   const me = backend.position();
   let got = 0;
   for (const building of ctx.env.townBuildings()) {
