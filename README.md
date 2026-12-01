@@ -34,7 +34,7 @@ The characters are in `config/actors.json`. Earlier casts are kept in `config/ro
 
 ## Make your own character
 
-The last entry in `config/actors.json` (`"id": "blank"`) is empty for you to fill in:
+Add an entry to `config/actors.json` (copying one that is there is easiest):
 
 | Field | What it is |
 |---|---|
@@ -48,7 +48,7 @@ The last entry in `config/actors.json` (`"id": "blank"`) is empty for you to fil
 | `ambition_hint` | What it is after in life |
 | `role`, `duties` | The job it does; copy a miner's or a builder's from another entry |
 
-You may also change its `id` (lower case, used for its data folder). Leave `control_port` as it is. The other eight are parodies; keep yours good-natured.
+Give it an `id` of its own (lower case, used for its data folder) and a `control_port` nobody else has. The others are parodies; keep yours good-natured.
 
 ## Running one actor
 
