@@ -1,0 +1,13 @@
+{
+  "operators": [
+    "YourMinecraftName"
+  ],
+  "group": {
+    "members": [
+      "YourMinecraftName"
+    ],
+    "anchor": "YourMinecraftName",
+    "inner_distance": 3,
+    "outer_distance": 10
+  }
+}

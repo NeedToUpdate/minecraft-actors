@@ -1,0 +1,35 @@
+{
+  "name": "garden gate",
+  "description": "A stone arch to walk under, 5 wide and 4 high, with a lamp on top: mark the way into the town, a garden or the station.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 5,
+    "y": 5,
+    "z": 1
+  },
+  "palette": {
+    "C": "cobblestone",
+    "W": "cobblestone_wall",
+    "S": "cobblestone_slab[type=bottom]",
+    "L": "torch"
+  },
+  "layers": [
+    [
+      "C...C"
+    ],
+    [
+      "W...W"
+    ],
+    [
+      "W...W"
+    ],
+    [
+      "CSSSC"
+    ],
+    [
+      "  L  "
+    ]
+  ],
+  "status": "unverified"
+}

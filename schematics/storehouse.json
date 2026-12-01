@@ -1,0 +1,49 @@
+{
+  "name": "storehouse",
+  "description": "Town storehouse, 6 by 5: two shared chests along the back wall, a door in the south wall and a slab roof. For materials anyone may take for town buildings.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 6,
+    "y": 4,
+    "z": 5
+  },
+  "palette": {
+    "C": "cobblestone",
+    "S": "cobblestone_slab[type=bottom]",
+    "H": "chest",
+    "D": "oak_door[facing=north,half=lower]",
+    "U": "oak_door[facing=north,half=upper]"
+  },
+  "layers": [
+    [
+      "CCCCCC",
+      "CH.H.C",
+      "C....C",
+      "C....C",
+      "CCDCCC"
+    ],
+    [
+      "CCCCCC",
+      "C....C",
+      "C....C",
+      "C....C",
+      "CCUCCC"
+    ],
+    [
+      "CCCCCC",
+      "C....C",
+      "C....C",
+      "C....C",
+      "CCCCCC"
+    ],
+    [
+      "SSSSSS",
+      "SSSSSS",
+      "SSSSSS",
+      "SSSSSS",
+      "SSSSSS"
+    ]
+  ],
+  "status": "unverified"
+}

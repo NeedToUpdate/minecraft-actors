@@ -1,0 +1,49 @@
+{
+  "name": "acacia tiny hut",
+  "description": "One-room acacia hut, 5 by 5, with log corner posts, a door in the south wall and a flat plank roof.",
+  "minecraft": "26.3",
+  "author": "project",
+  "status": "unverified",
+  "size": {
+    "x": 5,
+    "y": 4,
+    "z": 5
+  },
+  "palette": {
+    "L": "acacia_log[axis=y]",
+    "P": "acacia_planks",
+    "D": "acacia_door[facing=north,half=lower]",
+    "U": "acacia_door[facing=north,half=upper]",
+    "H": "chest"
+  },
+  "layers": [
+    [
+      "LPPPL",
+      "PH..P",
+      "P...P",
+      "P...P",
+      "LPDPL"
+    ],
+    [
+      "LPPPL",
+      "P...P",
+      "P...P",
+      "P...P",
+      "LPUPL"
+    ],
+    [
+      "LPPPL",
+      "P...P",
+      "P...P",
+      "P...P",
+      "LPPPL"
+    ],
+    [
+      "PPPPP",
+      "PPPPP",
+      "PPPPP",
+      "PPPPP",
+      "PPPPP"
+    ]
+  ]
+}

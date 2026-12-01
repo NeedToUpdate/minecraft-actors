@@ -1,0 +1,66 @@
+{
+  "name": "round hut",
+  "description": "Eight-sided cobblestone hut, 7 by 7, with a raised slab cap, a chest and room for a bed. Door in the south wall.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 7,
+    "y": 5,
+    "z": 7
+  },
+  "palette": {
+    "C": "cobblestone",
+    "S": "cobblestone_slab[type=bottom]",
+    "H": "chest",
+    "D": "oak_door[facing=north,half=lower]",
+    "U": "oak_door[facing=north,half=upper]"
+  },
+  "layers": [
+    [
+      "  CCC  ",
+      " C...C ",
+      "CH....C",
+      "C.....C",
+      "C.....C",
+      " C...C ",
+      "  CDC  "
+    ],
+    [
+      "  CCC  ",
+      " C...C ",
+      "C.....C",
+      "C.....C",
+      "C.....C",
+      " C...C ",
+      "  CUC  "
+    ],
+    [
+      "  CCC  ",
+      " C...C ",
+      "C.....C",
+      "C.....C",
+      "C.....C",
+      " C...C ",
+      "  CCC  "
+    ],
+    [
+      "  SSS  ",
+      " SCCCS ",
+      "SC...CS",
+      "SC...CS",
+      "SC...CS",
+      " SCCCS ",
+      "  SSS  "
+    ],
+    [
+      "       ",
+      "       ",
+      "  SSS  ",
+      "  SSS  ",
+      "  SSS  ",
+      "       ",
+      "       "
+    ]
+  ],
+  "status": "unverified"
+}

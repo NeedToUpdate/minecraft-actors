@@ -1,0 +1,10 @@
+{
+  "name": "floor patch row",
+  "description": "Three blocks of cobblestone in a row (north to south), set level with the ground, to close a trench someone could fall down.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": { "x": 1, "y": 1, "z": 3 },
+  "palette": { "C": "cobblestone" },
+  "layers": [ [ "C", "C", "C" ] ],
+  "status": "unverified"
+}

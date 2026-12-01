@@ -1,0 +1,30 @@
+{
+  "name": "lamp post",
+  "description": "A street lamp: three cobblestone wall segments with a torch on top. Light keeps monsters from appearing nearby at night.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 1,
+    "y": 4,
+    "z": 1
+  },
+  "palette": {
+    "W": "cobblestone_wall",
+    "L": "torch"
+  },
+  "layers": [
+    [
+      "W"
+    ],
+    [
+      "W"
+    ],
+    [
+      "W"
+    ],
+    [
+      "L"
+    ]
+  ],
+  "status": "unverified"
+}

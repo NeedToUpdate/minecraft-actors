@@ -1,0 +1,51 @@
+{
+  "name": "patchwork hut",
+  "description": "One-room hut, 5 by 5, built from whatever wood was to hand: acacia corner posts, oak walls, and a roof patterned in cherry, acacia and oak. Designed by Tansy.",
+  "minecraft": "26.3",
+  "author": "Tansy",
+  "size": {
+    "x": 5,
+    "y": 4,
+    "z": 5
+  },
+  "palette": {
+    "L": "acacia_log[axis=y]",
+    "P": "oak_planks",
+    "K": "cherry_planks",
+    "A": "acacia_planks",
+    "D": "cherry_door[facing=north,half=lower]",
+    "U": "cherry_door[facing=north,half=upper]",
+    "H": "chest"
+  },
+  "layers": [
+    [
+      "LPPPL",
+      "PH..P",
+      "P...P",
+      "P...P",
+      "LPDPL"
+    ],
+    [
+      "LPPPL",
+      "P...P",
+      "P...P",
+      "P...P",
+      "LPUPL"
+    ],
+    [
+      "LPPPL",
+      "P...P",
+      "P...P",
+      "P...P",
+      "LPPPL"
+    ],
+    [
+      "KAKAK",
+      "APKPA",
+      "KKPKK",
+      "APKPA",
+      "KAKAK"
+    ]
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+data/
+*.log
+.env
+.env.*
+!.env.example
+data-archive/
+# yours alone: where your server is, and who you are on it
+config/server.json
+config/local.json

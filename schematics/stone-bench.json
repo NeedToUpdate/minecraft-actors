@@ -1,0 +1,28 @@
+{
+  "name": "stone bench",
+  "description": "A bench to sit on: three stone slabs between two wall posts, with a lamp on one post.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 5,
+    "y": 3,
+    "z": 1
+  },
+  "palette": {
+    "W": "cobblestone_wall",
+    "S": "cobblestone_slab[type=bottom]",
+    "L": "torch"
+  },
+  "layers": [
+    [
+      "WSSSW"
+    ],
+    [
+      "W   W"
+    ],
+    [
+      "L    "
+    ]
+  ],
+  "status": "unverified"
+}

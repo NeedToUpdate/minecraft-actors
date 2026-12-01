@@ -1,0 +1,39 @@
+{
+  "name": "cherry well",
+  "description": "Dry town well: a cobblestone ring with four fence posts carrying a small plank roof. 3 by 3.",
+  "minecraft": "26.3",
+  "author": "project",
+  "status": "unverified",
+  "size": {
+    "x": 3,
+    "y": 4,
+    "z": 3
+  },
+  "palette": {
+    "C": "cobblestone",
+    "F": "cherry_fence",
+    "P": "cherry_planks"
+  },
+  "layers": [
+    [
+      "CCC",
+      "C.C",
+      "CCC"
+    ],
+    [
+      "F.F",
+      "...",
+      "F.F"
+    ],
+    [
+      "F.F",
+      "...",
+      "F.F"
+    ],
+    [
+      "PPP",
+      "PPP",
+      "PPP"
+    ]
+  ]
+}

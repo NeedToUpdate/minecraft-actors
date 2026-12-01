@@ -1,0 +1,63 @@
+{
+  "name": "courtyard house",
+  "description": "Small cobblestone house, 5 by 4, behind a walled front garden with a gap for a gate and two lamp posts: 7 by 8 in all. Chest inside.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 7,
+    "y": 4,
+    "z": 8
+  },
+  "palette": {
+    "C": "cobblestone",
+    "S": "cobblestone_slab[type=bottom]",
+    "W": "cobblestone_wall",
+    "H": "chest",
+    "L": "torch",
+    "D": "oak_door[facing=north,half=lower]",
+    "U": "oak_door[facing=north,half=upper]"
+  },
+  "layers": [
+    [
+      " CCCCC ",
+      " CH..C ",
+      " C...C ",
+      " CCDCC ",
+      "W     W",
+      "W     W",
+      "W     W",
+      "WWW WWW"
+    ],
+    [
+      " CCCCC ",
+      " C...C ",
+      " C...C ",
+      " CCUCC ",
+      "       ",
+      "       ",
+      "       ",
+      "W     W"
+    ],
+    [
+      " CCCCC ",
+      " C...C ",
+      " C...C ",
+      " CCCCC ",
+      "       ",
+      "       ",
+      "       ",
+      "L     L"
+    ],
+    [
+      " SSSSS ",
+      " SSSSS ",
+      " SSSSS ",
+      " SSSSS ",
+      "       ",
+      "       ",
+      "       ",
+      "       "
+    ]
+  ],
+  "status": "unverified"
+}

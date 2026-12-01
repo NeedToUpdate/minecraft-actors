@@ -1,0 +1,50 @@
+{
+  "name": "workshop",
+  "description": "Open-fronted town workshop, 7 by 5: two furnaces, a crafting table and a shared chest along the back wall, wall posts at the front and a slab roof. For everyone to craft and smelt in.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 7,
+    "y": 4,
+    "z": 5
+  },
+  "palette": {
+    "C": "cobblestone",
+    "F": "furnace",
+    "T": "crafting_table",
+    "H": "chest",
+    "W": "cobblestone_wall",
+    "S": "cobblestone_slab[type=bottom]"
+  },
+  "layers": [
+    [
+      "CCCCCCC",
+      "CFFTH.C",
+      "C.....C",
+      "C.....C",
+      "W.....W"
+    ],
+    [
+      "CCCCCCC",
+      "C.....C",
+      "C.....C",
+      "C.....C",
+      "W.....W"
+    ],
+    [
+      "CCCCCCC",
+      "C.....C",
+      "C.....C",
+      "C.....C",
+      "W.....W"
+    ],
+    [
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS"
+    ]
+  ],
+  "status": "unverified"
+}

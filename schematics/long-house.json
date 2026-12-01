@@ -1,0 +1,54 @@
+{
+  "name": "long house",
+  "description": "Two-room cobblestone house, 9 by 5: a living room with the door and a back room with the chest, joined by an open doorway, with a porch of wall posts and a slab roof.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 9,
+    "y": 4,
+    "z": 6
+  },
+  "palette": {
+    "C": "cobblestone",
+    "S": "cobblestone_slab[type=bottom]",
+    "W": "cobblestone_wall",
+    "H": "chest",
+    "D": "oak_door[facing=north,half=lower]",
+    "U": "oak_door[facing=north,half=upper]"
+  },
+  "layers": [
+    [
+      "CCCCCCCCC",
+      "C...C..HC",
+      "C.......C",
+      "C...C...C",
+      "CCDCCCCCC",
+      "W...W    "
+    ],
+    [
+      "CCCCCCCCC",
+      "C...C...C",
+      "C.......C",
+      "C...C...C",
+      "CCUCCCCCC",
+      "W...W    "
+    ],
+    [
+      "CCCCCCCCC",
+      "C...C...C",
+      "C...C...C",
+      "C...C...C",
+      "CCCCCCCCC",
+      "W...W    "
+    ],
+    [
+      "SSSSSSSSS",
+      "SSSSSSSSS",
+      "SSSSSSSSS",
+      "SSSSSSSSS",
+      "SSSSSSSSS",
+      "SSSSS    "
+    ]
+  ],
+  "status": "unverified"
+}

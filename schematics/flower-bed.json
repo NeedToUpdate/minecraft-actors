@@ -1,0 +1,30 @@
+{
+  "name": "flower bed",
+  "description": "A raised flower bed, 5 by 3: a low cobblestone-wall border round a strip of earth planted with dandelions and poppies.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 5,
+    "y": 2,
+    "z": 3
+  },
+  "palette": {
+    "W": "cobblestone_wall",
+    "E": "dirt",
+    "A": "dandelion",
+    "P": "poppy"
+  },
+  "layers": [
+    [
+      "WWWWW",
+      "WEEEW",
+      "WWWWW"
+    ],
+    [
+      "     ",
+      " APA ",
+      "     "
+    ]
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "watch cairn",
+  "description": "A stepped cobblestone cairn, 5 by 5 and four high, with a torch at the top and at each corner: a landmark to find the town by.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 5,
+    "y": 5,
+    "z": 5
+  },
+  "palette": {
+    "C": "cobblestone",
+    "S": "cobblestone_slab[type=bottom]",
+    "L": "torch"
+  },
+  "layers": [
+    [
+      "CCCCC",
+      "CCCCC",
+      "CCCCC",
+      "CCCCC",
+      "CCCCC"
+    ],
+    [
+      "L   L",
+      " CCC ",
+      " CCC ",
+      " CCC ",
+      "L   L"
+    ],
+    [
+      "     ",
+      " SCS ",
+      " CCC ",
+      " SCS ",
+      "     "
+    ],
+    [
+      "     ",
+      "     ",
+      "  C  ",
+      "     ",
+      "     "
+    ],
+    [
+      "     ",
+      "     ",
+      "  L  ",
+      "     ",
+      "     "
+    ]
+  ],
+  "status": "unverified"
+}

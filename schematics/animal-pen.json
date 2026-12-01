@@ -1,0 +1,27 @@
+{
+  "name": "animal pen",
+  "description": "A pen for cattle or sheep, 7 by 7: a ring of cobblestone wall with a gate in the middle of the south side and grass left inside. Lead two animals in (lead_animals), breed them (breed) and the town has meat for good.",
+  "minecraft": "26.3",
+  "author": "town",
+  "size": {
+    "x": 7,
+    "y": 1,
+    "z": 7
+  },
+  "palette": {
+    "W": "cobblestone_wall",
+    "G": "oak_fence_gate[facing=south,open=false]"
+  },
+  "layers": [
+    [
+      "WWWWWWW",
+      "W     W",
+      "W     W",
+      "W     W",
+      "W     W",
+      "W     W",
+      "WWWGWWW"
+    ]
+  ],
+  "status": "unverified"
+}

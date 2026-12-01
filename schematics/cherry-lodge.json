@@ -1,0 +1,50 @@
+{
+  "name": "cherry lodge",
+  "description": "Larger cherry house, 7 by 5, with a cobblestone footing, a door in the south wall and a flat plank roof.",
+  "minecraft": "26.3",
+  "author": "project",
+  "status": "unverified",
+  "size": {
+    "x": 7,
+    "y": 4,
+    "z": 5
+  },
+  "palette": {
+    "L": "cherry_log[axis=y]",
+    "P": "cherry_planks",
+    "C": "cobblestone",
+    "D": "cherry_door[facing=north,half=lower]",
+    "U": "cherry_door[facing=north,half=upper]",
+    "H": "chest"
+  },
+  "layers": [
+    [
+      "LCCCCCL",
+      "CH....C",
+      "C.....C",
+      "C.....C",
+      "LCCDCCL"
+    ],
+    [
+      "LPPPPPL",
+      "P.....P",
+      "P.....P",
+      "P.....P",
+      "LPPUPPL"
+    ],
+    [
+      "LPPPPPL",
+      "P.....P",
+      "P.....P",
+      "P.....P",
+      "LPPPPPL"
+    ],
+    [
+      "PPPPPPP",
+      "PPPPPPP",
+      "PPPPPPP",
+      "PPPPPPP",
+      "PPPPPPP"
+    ]
+  ]
+}
